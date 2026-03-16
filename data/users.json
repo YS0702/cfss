@@ -1,0 +1,16 @@
+{
+  "users": {
+    "alice": {
+      "forward_target": "charlie",
+      "forward_type": "BUSY",
+      "password": "pass123",
+      "registered": true
+    },
+    "bob": {
+      "forward_target": "",
+      "forward_type": "NONE",
+      "password": "pass123",
+      "registered": true
+    }
+  }
+}

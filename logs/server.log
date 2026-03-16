@@ -1,0 +1,52 @@
+[2026-03-16 08:19:13][INFO] CFSS Server listening on port 9090
+[2026-03-16 08:23:03][INFO] CLIENT connected: 127.0.0.1:34596
+[2026-03-16 08:23:03][INFO] CLIENT disconnected: 127.0.0.1:34596
+[2026-03-16 08:23:28][INFO] CLIENT connected: 127.0.0.1:35712
+[2026-03-16 08:23:28][INFO] CLIENT disconnected: 127.0.0.1:35712
+[2026-03-16 08:28:06][INFO] CLIENT connected: 127.0.0.1:39618
+[2026-03-16 08:28:06][INFO] ADMIN_ADD user=alice OK
+[2026-03-16 08:28:06][INFO] CLIENT disconnected: 127.0.0.1:39618
+[2026-03-16 08:28:25][INFO] CLIENT connected: 127.0.0.1:50082
+[2026-03-16 08:28:25][INFO] REGISTER user=alice OK
+[2026-03-16 08:28:25][INFO] CLIENT disconnected: 127.0.0.1:50082
+[2026-03-16 08:28:53][INFO] CLIENT connected: 127.0.0.1:35806
+[2026-03-16 08:28:53][INFO] ACTIVATE user=alice type=UNCONDITIONAL target=bob OK
+[2026-03-16 08:28:53][INFO] CLIENT disconnected: 127.0.0.1:35806
+[2026-03-16 08:29:15][INFO] CLIENT connected: 127.0.0.1:34310
+[2026-03-16 08:29:15][INFO] ADMIN_ADD user=bob OK
+[2026-03-16 08:29:15][INFO] CLIENT disconnected: 127.0.0.1:34310
+[2026-03-16 08:29:24][INFO] CLIENT connected: 127.0.0.1:46568
+[2026-03-16 08:29:24][INFO] REGISTER user=bob OK
+[2026-03-16 08:29:24][INFO] CLIENT disconnected: 127.0.0.1:46568
+[2026-03-16 08:29:36][INFO] CLIENT connected: 127.0.0.1:56002
+[2026-03-16 08:29:36][INFO] CALL bob -> alice => bob (forwarded_unconditional)
+[2026-03-16 08:29:36][INFO] CLIENT disconnected: 127.0.0.1:56002
+[2026-03-16 08:37:44][INFO] CFSS Server listening on port 9090
+[2026-03-16 08:38:22][INFO] CLIENT connected: 127.0.0.1:56262
+[2026-03-16 08:38:22][INFO] ADMIN_ADD user=alice EXISTS
+[2026-03-16 08:38:22][INFO] CLIENT disconnected: 127.0.0.1:56262
+[2026-03-16 08:40:26][INFO] CLIENT connected: 127.0.0.1:41676
+[2026-03-16 08:40:26][INFO] ACTIVATE user=alice type=UNCONDITIONAL target=charlie OK
+[2026-03-16 08:40:26][INFO] CLIENT disconnected: 127.0.0.1:41676
+[2026-03-16 08:40:43][INFO] CLIENT connected: 127.0.0.1:48060
+[2026-03-16 08:40:43][INFO] CALL bob -> alice => charlie (forwarded_unconditional)
+[2026-03-16 08:40:43][INFO] CLIENT disconnected: 127.0.0.1:48060
+[2026-03-16 08:41:06][INFO] CLIENT connected: 127.0.0.1:60170
+[2026-03-16 08:41:06][INFO] ACTIVATE user=alice type=BUSY target=charlie OK
+[2026-03-16 08:41:06][INFO] CLIENT disconnected: 127.0.0.1:60170
+[2026-03-16 08:41:14][INFO] CLIENT connected: 127.0.0.1:36092
+[2026-03-16 08:41:14][INFO] CALL bob -> alice => charlie (forwarded_busy)
+[2026-03-16 08:41:14][INFO] CLIENT disconnected: 127.0.0.1:36092
+[2026-03-16 08:50:33][INFO] CFSS Server listening on port 9191
+[2026-03-16 08:51:27][INFO] CLIENT connected: 127.0.0.1:47180
+[2026-03-16 08:51:27][INFO] DEACTIVATE user=alice OK
+[2026-03-16 08:51:27][INFO] CLIENT disconnected: 127.0.0.1:47180
+[2026-03-16 08:51:38][INFO] CLIENT connected: 127.0.0.1:58144
+[2026-03-16 08:51:38][INFO] CALL bob -> alice => alice (direct)
+[2026-03-16 08:51:38][INFO] CLIENT disconnected: 127.0.0.1:58144
+[2026-03-16 08:51:56][INFO] CLIENT connected: 127.0.0.1:55100
+[2026-03-16 08:51:56][INFO] ACTIVATE user=alice type=BUSY target=charlie OK
+[2026-03-16 08:51:56][INFO] CLIENT disconnected: 127.0.0.1:55100
+[2026-03-16 08:52:08][INFO] CLIENT connected: 127.0.0.1:59384
+[2026-03-16 08:52:08][INFO] CALL bob -> alice => charlie (forwarded_busy)
+[2026-03-16 08:52:08][INFO] CLIENT disconnected: 127.0.0.1:59384
